@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <title>Festival de emprendedores a la Luna llena</title>
+    <link href="style.css" rel="stylesheet">
+  </head>
+
+  <script>
+  const btn = document.querySelector('.menu-btn');
+  const item = btn.parentElement;
+
+  function cerrar() {
+    item.classList.remove('abierto');
+    btn.setAttribute('aria-expanded', 'false');
+  }
+
+  btn.addEventListener('click', () => {
+    const abierto = item.classList.toggle('abierto');
+    btn.setAttribute('aria-expanded', abierto);
+  });
+
+  document.querySelectorAll('.submenu a').forEach(a =>
+    a.addEventListener('click', cerrar)
+  );
+  </script>
+  
+  <body>
+
+    <header class="header">
+    <h1>Festival de emprendedores a la Luna llena</h1>
+    <p>Parrafo super genial que aun no escribi</p>
+    </header>
+    
+    <main class="contenido">
+
+      <div class="fotoprincipal">
+        
+        <img src="imagenes/noche.jpg" alt="Lago de Colón Bs As a la tarde, luna llena en el horizonte">
+      </div>
+      
+      <nav class="menu-container">
+        
+        <ul class="menu">
+          
+          <button class="menu-btn" aria-expanded="false">Categorias</button>
+          <ul class="submenu">
+            <li><a href="#fechas">Fechas y horarios</a></li>
+            <li><a href="#quevende">¿Que productos ofrecen los emprendimientos que participan?</a></li>
+            <li><a href="#bandas">Artistas invitados</a></li>
+            <li><a href="#unite">¿Eres emprendedor? Unete al evento!</a></li>
+            
+          </ul>
+        </ul>
+      </nav>
+      
+      <div class="tarjetas">
+        <h2 id="fechas">Fechas y horarios</h2>
+        <p>parrafo cool diciendo los horarios</p>
+      </div>
+      
+      <div class="tarjetas">
+        <h2 id="quevende">¿Que productos ofrecen los emprendimientos que participan?</h2>
+        
+        <div class="galeria">
+          
+          <div class="imageneslado">
+            
+            <img src="imagenes/comida.jpg" alt="Comida y dulces">
+            <p>Comida y dulces artesanales</p>
+          </div>
+          
+          <div class="imageneslado">
+            <img src="imagenes/artesanias.jpg" alt="artesanias">
+            <p>Artesanias</p>
+          </div>
+          
+          <div class="imageneslado">
+            <img src="imagenes/libros.jpg" alt="libros">
+            <p>Libros nuevos y de segunda mano</p>
+          </div>
+          
+          <div class="imageneslado">
+            <img src="imagenes/bijou.jpg" alt="Piezas de Bijouterie">
+            <p>Bijouterie</p>
+          </div>
+          
+          <div class="imageneslado">
+            <img src="imagenes/ropa.jpg" alt="Puesto de ropa y calzado">
+            <p>Ropa y calzado</p>
+          </div>
+          
+          <div class="imageneslado">
+            <img src="imagenes/juguetes.jpg" alt="Puesto de juguetes">
+            <p>Juguetes</p>
+          </div>
+        
+        </div>
+      </div>
+      
+      <div class="tarjetas">
+        <h2 id="bandas">Artistas invitados</h2>
+        <p>Parrafo genial contandote de las bandas</p>
+        
+        <div class="galeria2">
+          <img src="imagenes/trasnochados.jpg" alt="Logotipo Banda Trasnochados">
+          <img src="imagenes/norteños.jpg" alt="Logotipo banda Los Norteños">
+        </div>
+      </div>
+      
+      <div class="tarjetas">
+        <h2 id="unite">¿Eres emprendedor? Unete al evento!</h2>
+        <a class="button"
+        href= "https://www.paranadafalsolinkalevento.com"
+        target="_blank">Haz click aqui!</a>
+      </div>
+    </main>
+
+    <footer class="piepagina">
+      <a href="https://www.municipalidadcolonpba.gob.ar/">
+        <img src="imagenes/municipalidad.png" alt="Logotipo Municipalidad de Colón">
+      </a>
+      <p>Municipalidad de Colón Buenos Aires - 2026</p>
+      <p><strong>Contacto: +54 11 2473 - XXXXXX</strong></p>
+    </footer>
+  
+  </body>
+  
+</html>
